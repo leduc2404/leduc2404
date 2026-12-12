@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Lê Đức — Automation &amp; Systems Engineer">
+  <defs>
+    <pattern id="editorial-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#e5e5de" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="280" fill="#f2f2ee" />
+  <rect x="20" y="20" width="1160" height="240" fill="url(#editorial-grid)" />
+  <rect x="20" y="20" width="1160" height="240" fill="none" stroke="#d4d4cc" stroke-width="1" />
+
+  <!-- Top metadata bar -->
+  <text x="44" y="46" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.4" fill="#6b726b">DISPATCH // GITHUB PROFILE · @LEDUC2404</text>
+  <text x="1156" y="46" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2" fill="#6b726b">16.0544° N, 108.2022° E · DA NANG, VN</text>
+  <line x1="20" y1="62" x2="1180" y2="62" stroke="#d4d4cc" stroke-width="1" />
+
+  <!-- Left editorial masthead -->
+  <rect x="44" y="93" width="7" height="7" fill="#1f5c44" />
+  <text x="60" y="101" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.8" fill="#1f5c44">AUTOMATION &amp; SYSTEMS ENGINEER</text>
+
+  <text x="44" y="160" font-family="'Bricolage Grotesque', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="54" font-weight="700" letter-spacing="-0.8" fill="#141614">Lê Đức</text>
+  <text x="44" y="198" font-family="'Be Vietnam Pro', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15.5" font-weight="400" fill="#525852">Multi-account pipelines · AI workflows · Production web portals · Local-first software</text>
+
+  <!-- Right architectural schematic -->
+  <g font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="796" y="88" width="106" height="64" fill="#eaeae4" stroke="#d4d4cc" stroke-width="1" />
+    <text x="808" y="108" font-size="10" letter-spacing="1" fill="#1f5c44">SYS-01</text>
+    <text x="808" y="128" font-size="12" font-weight="600" fill="#141614">INGEST</text>
+    <text x="808" y="143" font-size="10" fill="#6b726b">Crawl &amp; Dedup</text>
+
+    <line x1="902" y1="120" x2="923" y2="120" stroke="#d4d4cc" stroke-width="1.2" />
+    <polygon points="920,116 927,120 920,124" fill="#1f5c44" />
+
+    <rect x="927" y="88" width="106" height="64" fill="#eaeae4" stroke="#d4d4cc" stroke-width="1" />
+    <text x="939" y="108" font-size="10" letter-spacing="1" fill="#1f5c44">SYS-02</text>
+    <text x="939" y="128" font-size="12" font-weight="600" fill="#141614">PROCESS</text>
+    <text x="939" y="143" font-size="10" fill="#6b726b">AI &amp; Signing</text>
+
+    <line x1="1033" y1="120" x2="1054" y2="120" stroke="#d4d4cc" stroke-width="1.2" />
+    <polygon points="1051,116 1058,120 1051,124" fill="#1f5c44" />
+
+    <rect x="1058" y="88" width="98" height="64" fill="#eaeae4" stroke="#d4d4cc" stroke-width="1" />
+    <text x="1070" y="108" font-size="10" letter-spacing="1" fill="#1f5c44">SYS-03</text>
+    <text x="1070" y="128" font-size="12" font-weight="600" fill="#141614">SHIP</text>
+    <text x="1070" y="143" font-size="10" fill="#6b726b">Web &amp; Local</text>
+
+    <rect x="796" y="166" width="360" height="44" fill="#f2f2ee" stroke="#d4d4cc" stroke-width="1" />
+    <text x="808" y="184" font-size="10" letter-spacing="0.8" fill="#6b726b">STACK: PYTHON · TS · REACT 19 · NEXT.JS · SQLITE WASM</text>
+    <text x="808" y="200" font-size="10" letter-spacing="0.8" fill="#1f5c44">MODE:  UNATTENDED · LOCAL-FIRST · ZERO-LOCK-IN</text>
+  </g>
+
+  <!-- Bottom colophon bar -->
+  <line x1="20" y1="228" x2="1180" y2="228" stroke="#d4d4cc" stroke-width="1" />
+  <text x="44" y="248" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#525852">leducisme.cv</text>
+  <text x="600" y="248" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#6b726b">contact@leducisme.cv</text>
+  <text x="1156" y="248" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#525852">github.com/leduc2404</text>
+</svg>
