@@ -29,7 +29,7 @@ Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust
 | **[IG Archive Studio](https://github.com/leduc2404/ig-archive-studio)** | Dual-runtime Instagram Direct archive viewer with browser SQLite WASM + OPFS FTS5 trigram search &amp; zero-dep Node.js mode | `JavaScript · SQLite WASM · OPFS · Node.js` | [leducisme.cv/ins-json](https://leducisme.cv/ins-json/) |
 | **[Pham Land](https://github.com/leduc2404/pham-land)** | Production Central Vietnam real estate portal with Next.js SSR, structured property search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
 | **[Quitz](https://github.com/leduc2404/quitz)** | Offline-first quiz &amp; flashcard PWA with multi-schema JSON import, Leitner SRS &amp; URL-compressed sharing | `JavaScript · Vite · PWA · Firebase` | [leducisme.cv/quitz](https://leducisme.cv/quitz/) |
-| **[OrbitOKX](https://github.com/leduc2404/orbit-okx)** | Pure-Python multi-account OKX Square automation pipeline with crawl/dedup, Gemini rewriting, ECDSA signing &amp; Telegram control | `Python · curl_cffi · SQLite · Gemini` | [Source](https://github.com/leduc2404/orbit-okx) |
+| **OrbitOKX** | Pure-Python multi-account OKX Square automation pipeline with crawl/dedup, Gemini rewriting, ECDSA signing &amp; Telegram control | `Python · curl_cffi · SQLite · Gemini` | [Overview](https://leducisme.cv/en#record) |
 | **[leducisme.cv](https://github.com/leduc2404/portfolio)** | Bilingual SSG engineering portfolio &amp; strict 1-page printable A4 CV with interactive SVG system blueprints | `React 19 · Vite 7 · SSG` | [leducisme.cv](https://leducisme.cv) |
 
 ## Case Studies &amp; Operational Systems
@@ -37,11 +37,9 @@ Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust
 - **Multi-Account Content Publishing Architecture** — Unattended crawl, deduplication, AI synthesis, and signed-API dispatch (`$4,000+` cumulative gross payouts on Binance Square; `≈ $500` standalone ECDSA-signed OKX Square run). [Read case studies on leducisme.cv](https://leducisme.cv/en)
 - **Parallel AI Media &amp; Local-First Browser Systems** — Quota-rotating AI processing pipelines, OPFS/IndexedDB storage layers, and zero-server client tools. [Architecture blueprints &amp; CV](https://leducisme.cv/en/cv)
 
-## Tools, Extensions &amp; Academic Projects
+## Tools &amp; Extensions
 
-- **[exam-renderer](https://github.com/leduc2404/exam-renderer)** ([Live](https://leducisme.cv/exam/)) — Structured Markdown/JSON exam renderer with KaTeX math typesetting &amp; Recharts analytics.
-- **[fin271-startup-deck](https://github.com/leduc2404/fin271-startup-deck)** ([Live](https://deck-umber-five.vercel.app)) — Interactive React 19 presentation deck &amp; PDF exporter (`100 Triệu Đồng — Kế hoạch cà phê mang đi`).
-- **[eco152-study-hub](https://github.com/leduc2404/eco152-study-hub)** ([Live](https://leducisme.cv/eco-152/)) — Static study hub for Microeconomics (`ECO 152`) and Probability &amp; Statistics (`XSTK`).
+- **[Exam Renderer](https://leducisme.cv/exam/)** — Structured Markdown/JSON exam renderer with KaTeX math typesetting &amp; Recharts analytics.
 - **[affiliate-shop](https://github.com/leduc2404/affiliate-shop)** ([Live](https://leducisme.cv/shop)) — Next.js affiliate product storefront and coupon catalog.
 - **[blog-content-extractor](https://github.com/leduc2404/blog-content-extractor)** &amp; **[binance-profile-monitor](https://github.com/leduc2404/binance-profile-monitor)** — Chrome Manifest V3 extensions for web-to-Markdown extraction and profile metadata monitoring.
 
