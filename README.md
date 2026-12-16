@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <a href="https://leducisme.cv">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -18,12 +18,13 @@
 
 ---
 
-Automation &amp; systems engineer based in Da Nang, Vietnam. I build unattended multi-account automation pipelines, parallel AI workflows, production web portals, and local-first browser software.
+Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust/Tauri v2 desktop software, unattended multi-account automation pipelines, parallel AI workflows, production web portals, and local-first browser apps.
 
 ## Selected Work
 
 | Project | Focus | Stack | Live |
 |---|---|---|---|
+| **[Keepframe](https://github.com/leduc2404/keepframe)** | Native Windows desktop client &amp; desktop-pinned widget (Win32 HWND_BOTTOM, pure-Rust BYOK APK key extractor, 5-layer SDK, Dexie LRU cache, WebSocket chat &amp; FFmpeg) | `Tauri v2 · Rust · React 19 · TypeScript` | [Release v1.0.0](https://github.com/leduc2404/keepframe/releases/latest) |
 | **[Lumen](https://github.com/leduc2404/lumen-ebook)** | Local-first multi-format ebook &amp; PDF reader PWA (15 formats, 17 Dexie tables, SHA-256 persistence, FSRS review, BYOK AI) | `TypeScript · React · Dexie · PWA` | [leducisme.cv/lumen](https://leducisme.cv/lumen/) |
 | **[IG Archive Studio](https://github.com/leduc2404/ig-archive-studio)** | Dual-runtime Instagram Direct archive viewer with browser SQLite WASM + OPFS FTS5 trigram search &amp; zero-dep Node.js mode | `JavaScript · SQLite WASM · OPFS · Node.js` | [leducisme.cv/ins-json](https://leducisme.cv/ins-json/) |
 | **[Pham Land](https://github.com/leduc2404/pham-land)** | Production Central Vietnam real estate portal with Next.js SSR, structured property search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
@@ -48,6 +49,7 @@ Automation &amp; systems engineer based in Da Nang, Vietnam. I build unattended 
 
 | Domain | Primary Technologies |
 |---|---|
+| **Native Desktop** | `Tauri v2`, `Rust`, `Win32 API`, `WebView2`, `FFmpeg` |
 | **Automation &amp; AI** | `Python`, `curl_cffi`, `ECDSA`, `SQLite WAL`, `Gemini / OpenAI APIs`, `Telegram Bot API` |
 | **Web &amp; Systems** | `TypeScript`, `React 19`, `Next.js`, `Vite`, `Node.js (node:sqlite, node:test)`, `Vercel Edge` |
 | **Local-First &amp; PWA** | `IndexedDB / Dexie`, `SQLite WASM`, `OPFS`, `FTS5`, `Service Workers`, `PDF.js` |
