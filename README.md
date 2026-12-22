@@ -14,6 +14,14 @@
   <a href="mailto:contact@leducisme.cv">contact@leducisme.cv</a>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=5AE0A4&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=28&amp;lines=Native+desktop+(Rust+%2F+Tauri+v2)+%E2%80%94+Windows+%26+Linux;Local-first+apps+%E2%80%94+Dexie+%C2%B7+SQLite+WASM+%C2%B7+OPFS;Production+web+%26+AI+%E2%80%94+React+19+%C2%B7+Next.js+%C2%B7+Python" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=085436&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=28&amp;lines=Native+desktop+(Rust+%2F+Tauri+v2)+%E2%80%94+Windows+%26+Linux;Local-first+apps+%E2%80%94+Dexie+%C2%B7+SQLite+WASM+%C2%B7+OPFS;Production+web+%26+AI+%E2%80%94+React+19+%C2%B7+Next.js+%C2%B7+Python" />
+    <img alt="Focus areas" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=085436&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=28&amp;lines=Native+desktop+(Rust+%2F+Tauri+v2)+%E2%80%94+Windows+%26+Linux;Local-first+apps+%E2%80%94+Dexie+%C2%B7+SQLite+WASM+%C2%B7+OPFS;Production+web+%26+AI+%E2%80%94+React+19+%C2%B7+Next.js+%C2%B7+Python" />
+  </picture>
+</p>
+
 ---
 
 Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust/Tauri v2 desktop software, local-first browser apps, production web portals, and AI workflows.
@@ -39,8 +47,38 @@ Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust
 | **Automation &amp; AI** | `Python`, `SQLite WAL`, `Gemini / OpenAI APIs`, `Telegram Bot API` |
 | **Data &amp; Cloud** | `Firebase / Firestore`, `Supabase`, `Tailwind CSS` |
 
----
+## Activity &amp; Languages
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=leduc2404&amp;show_icons=true&amp;hide=stars,contribs&amp;hide_rank=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=true&amp;custom_title=GitHub+Activity&amp;title_color=5ae0a4&amp;text_color=eeefe9&amp;icon_color=3cd08e&amp;bg_color=161916&amp;border_color=303530&amp;border_radius=0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=leduc2404&amp;show_icons=true&amp;hide=stars,contribs&amp;hide_rank=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=true&amp;custom_title=GitHub+Activity&amp;title_color=085436&amp;text_color=111311&amp;icon_color=0c6b47&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
+    <img alt="GitHub Activity" height="150" src="https://github-readme-stats.vercel.app/api?username=leduc2404&amp;show_icons=true&amp;hide=stars,contribs&amp;hide_rank=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=true&amp;custom_title=GitHub+Activity&amp;title_color=085436&amp;text_color=111311&amp;icon_color=0c6b47&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=5ae0a4&amp;text_color=eeefe9&amp;bg_color=161916&amp;border_color=303530&amp;border_radius=0" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=085436&amp;text_color=111311&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
+    <img alt="Top Languages" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=085436&amp;text_color=111311&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
+  </picture>
+</p>
+
+## Contribution Graph
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/leduc2404/leduc2404/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/leduc2404/leduc2404/output/snake-light.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/leduc2404/leduc2404/output/snake-dark.svg" width="100%" />
+  </picture>
+</p>
 
 <p align="center">
   <sub>Da Nang, Vietnam · 16.0544° N, 108.2022° E · <a href="mailto:contact@leducisme.cv">contact@leducisme.cv</a></sub>
 </p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;height=6&amp;color=3cd08e&amp;section=footer" />
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;height=6&amp;color=0c6b47&amp;section=footer" />
+  <img alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=6&amp;color=0c6b47&amp;section=footer" width="100%" />
+</picture>
