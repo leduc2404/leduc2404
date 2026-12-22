@@ -1,4 +1,4 @@
-<p align="center">
+﻿<p align="center">
   <a href="https://leducisme.cv">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -47,15 +47,9 @@ Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust
 | **Automation &amp; AI** | `Python`, `SQLite WAL`, `Gemini / OpenAI APIs`, `Telegram Bot API` |
 | **Data &amp; Cloud** | `Firebase / Firestore`, `Supabase`, `Tailwind CSS` |
 
-## Activity &amp; Languages
+## Languages
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=leduc2404&amp;show_icons=true&amp;hide=stars,contribs&amp;hide_rank=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=true&amp;custom_title=GitHub+Activity&amp;title_color=5ae0a4&amp;text_color=eeefe9&amp;icon_color=3cd08e&amp;bg_color=161916&amp;border_color=303530&amp;border_radius=0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=leduc2404&amp;show_icons=true&amp;hide=stars,contribs&amp;hide_rank=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=true&amp;custom_title=GitHub+Activity&amp;title_color=085436&amp;text_color=111311&amp;icon_color=0c6b47&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
-    <img alt="GitHub Activity" height="150" src="https://github-readme-stats.vercel.app/api?username=leduc2404&amp;show_icons=true&amp;hide=stars,contribs&amp;hide_rank=true&amp;include_all_commits=true&amp;count_private=true&amp;disable_animations=true&amp;custom_title=GitHub+Activity&amp;title_color=085436&amp;text_color=111311&amp;icon_color=0c6b47&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
-  </picture>
-  &nbsp;
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=5ae0a4&amp;text_color=eeefe9&amp;bg_color=161916&amp;border_color=303530&amp;border_radius=0" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=085436&amp;text_color=111311&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
