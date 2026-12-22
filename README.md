@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <a href="https://leducisme.cv">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -16,39 +16,28 @@
 
 ---
 
-Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust/Tauri v2 desktop software, unattended multi-account automation pipelines, parallel AI workflows, production web portals, and local-first browser apps.
+Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust/Tauri v2 desktop software, local-first browser apps, production web portals, and AI workflows.
 
 ## Selected Work
 
 | Project | Focus | Stack | Live |
 |---|---|---|---|
-| **[Keepframe](https://github.com/leduc2404/keepframe)** | Native Windows desktop client &amp; desktop-pinned widget (Win32 HWND_BOTTOM, pure-Rust BYOK APK key extractor, 5-layer SDK, Dexie LRU cache, WebSocket chat &amp; FFmpeg) | `Tauri v2 · Rust · React 19 · TypeScript` | [Release v1.0.0](https://github.com/leduc2404/keepframe/releases/latest) |
-| **[Lumen](https://github.com/leduc2404/lumen-ebook)** | Local-first multi-format ebook &amp; PDF reader PWA (15 formats, 17 Dexie tables, SHA-256 persistence, FSRS review, BYOK AI) | `TypeScript · React · Dexie · PWA` | [leducisme.cv/lumen](https://leducisme.cv/lumen/) |
-| **[IG Archive Studio](https://github.com/leduc2404/ig-archive-studio)** | Dual-runtime Instagram Direct archive viewer with browser SQLite WASM + OPFS FTS5 trigram search &amp; zero-dep Node.js mode | `JavaScript · SQLite WASM · OPFS · Node.js` | [leducisme.cv/ins-json](https://leducisme.cv/ins-json/) |
-| **[Pham Land](https://github.com/leduc2404/pham-land)** | Production Central Vietnam real estate portal with Next.js SSR, structured property search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
-| **[Quitz](https://github.com/leduc2404/quitz)** | Offline-first quiz &amp; flashcard PWA with multi-schema JSON import, Leitner SRS &amp; URL-compressed sharing | `JavaScript · Vite · PWA · Firebase` | [leducisme.cv/quitz](https://leducisme.cv/quitz/) |
-| **[leducisme.cv](https://github.com/leduc2404/portfolio)** | Bilingual SSG engineering portfolio &amp; strict 1-page printable A4 CV with interactive SVG system blueprints | `React 19 · Vite 7 · SSG` | [leducisme.cv](https://leducisme.cv) |
-
-## Case Studies &amp; Operational Systems
-
-- **Multi-Account Content Publishing Architecture** — Unattended crawl, deduplication, AI synthesis, and signed-API dispatch (`$4,000+` cumulative gross payouts on Binance Square; `≈ $500` standalone ECDSA-signed OKX Square run). [Read case studies on leducisme.cv](https://leducisme.cv/en)
-- **Parallel AI Media &amp; Local-First Browser Systems** — Quota-rotating AI processing pipelines, OPFS/IndexedDB storage layers, and zero-server client tools. [Architecture blueprints &amp; CV](https://leducisme.cv/en/cv)
-
-## Tools &amp; Extensions
-
-- **[Exam Renderer](https://leducisme.cv/exam/)** — Structured Markdown/JSON exam renderer with KaTeX math typesetting &amp; Recharts analytics.
-- **[affiliate-shop](https://github.com/leduc2404/affiliate-shop)** ([Live](https://leducisme.cv/shop)) — Next.js affiliate product storefront and coupon catalog.
-- **[blog-content-extractor](https://github.com/leduc2404/blog-content-extractor)** &amp; **[binance-profile-monitor](https://github.com/leduc2404/binance-profile-monitor)** — Chrome Manifest V3 extensions for web-to-Markdown extraction and profile metadata monitoring.
+| **[Keepframe](https://github.com/leduc2404/keepframe)** | Native desktop client &amp; pinned widget for Windows &amp; Linux (Win32 `HWND_BOTTOM`, pure-Rust BYOK APK extractor, 5-layer SDK) | `Tauri v2 · Rust · React 19` | [Release v2.0.1](https://github.com/leduc2404/keepframe/releases/latest) |
+| **[Lumen](https://github.com/leduc2404/lumen-ebook)** | Local-first 15-format ebook &amp; PDF reader PWA (17 Dexie tables, SHA-256 sync, FSRS review, BYOK AI) | `TypeScript · React · Dexie` | [leducisme.cv/lumen](https://leducisme.cv/lumen/) |
+| **[IG Archive Studio](https://github.com/leduc2404/ig-archive-studio)** | Dual-runtime Instagram archive viewer with SQLite WASM + OPFS FTS5 trigram search &amp; Node.js mode | `JavaScript · SQLite WASM · OPFS` | [leducisme.cv/ins-json](https://leducisme.cv/ins-json/) |
+| **[Pham Land](https://github.com/leduc2404/pham-land)** | Production real estate portal with Next.js SSR, structured search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
+| **[Quitz](https://github.com/leduc2404/quitz)** | Offline-first quiz PWA with multi-schema JSON import, Leitner SRS &amp; URL-compressed sharing | `JavaScript · Vite · PWA` | [leducisme.cv/quitz](https://leducisme.cv/quitz/) |
+| **[leducisme.cv](https://github.com/leduc2404/portfolio)** | Bilingual SSG engineering portfolio &amp; 1-page A4 CV with interactive SVG system blueprints | `React 19 · Vite 7 · SSG` | [leducisme.cv](https://leducisme.cv) |
 
 ## Technical Stack
 
 | Domain | Primary Technologies |
 |---|---|
-| **Native Desktop** | `Tauri v2`, `Rust`, `Win32 API`, `WebView2`, `FFmpeg` |
-| **Automation &amp; AI** | `Python`, `curl_cffi`, `ECDSA`, `SQLite WAL`, `Gemini / OpenAI APIs`, `Telegram Bot API` |
-| **Web &amp; Systems** | `TypeScript`, `React 19`, `Next.js`, `Vite`, `Node.js (node:sqlite, node:test)`, `Vercel Edge` |
+| **Native Desktop** | `Tauri v2`, `Rust`, `Win32 API`, `Linux / AppImage`, `WebView2`, `FFmpeg` |
 | **Local-First &amp; PWA** | `IndexedDB / Dexie`, `SQLite WASM`, `OPFS`, `FTS5`, `Service Workers`, `PDF.js` |
-| **Data &amp; Extensions** | `Firebase / Firestore`, `Supabase`, `Chrome Manifest V3`, `Tailwind CSS` |
+| **Web &amp; Systems** | `TypeScript`, `React 19`, `Next.js`, `Vite`, `Node.js (node:sqlite, node:test)`, `Vercel Edge` |
+| **Automation &amp; AI** | `Python`, `SQLite WAL`, `Gemini / OpenAI APIs`, `Telegram Bot API` |
+| **Data &amp; Cloud** | `Firebase / Firestore`, `Supabase`, `Tailwind CSS` |
 
 ---
 
