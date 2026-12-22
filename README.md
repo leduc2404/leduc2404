@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <a href="https://leducisme.cv">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -35,7 +35,7 @@ Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust
 | **[IG Archive Studio](https://github.com/leduc2404/ig-archive-studio)** | Dual-runtime Instagram archive viewer with SQLite WASM + OPFS FTS5 trigram search &amp; Node.js mode | `JavaScript · SQLite WASM · OPFS` | [leducisme.cv/ins-json](https://leducisme.cv/ins-json/) |
 | **[Pham Land](https://github.com/leduc2404/pham-land)** | Production real estate portal with Next.js SSR, structured search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
 | **[Quitz](https://github.com/leduc2404/quitz)** | Offline-first quiz PWA with multi-schema JSON import, Leitner SRS &amp; URL-compressed sharing | `JavaScript · Vite · PWA` | [leducisme.cv/quitz](https://leducisme.cv/quitz/) |
-| **[leducisme.cv](https://github.com/leduc2404/portfolio)** | Bilingual SSG engineering portfolio &amp; 1-page A4 CV with interactive SVG system blueprints | `React 19 · Vite 7 · SSG` | [leducisme.cv](https://leducisme.cv) |
+| **[Video Automation Studio](https://github.com/leduc2404/video-automation)** | 8-stage parallel AI video localisation &amp; OCR subtitle-masking pipeline with Remotion 4, React 19 UI &amp; Telegram bot | `Python · React 19 · Remotion 4` | [Case study](https://leducisme.cv/en/work/video-automation) |
 
 ## Technical Stack
 
