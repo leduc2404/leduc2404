@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-      <img alt="Lê Đức — Automation &amp; Systems Engineer" src="./assets/banner-light.svg" width="100%" />
+      <img alt="Lê Đức — Software Developer" src="./assets/banner-light.svg" width="100%" />
     </picture>
   </a>
 </p>
@@ -24,7 +24,7 @@
 
 ---
 
-Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust/Tauri v2 desktop software, local-first browser apps, production web portals, and AI workflows.
+Financial Technology undergraduate in Da Nang, Vietnam. Building open-source native Rust/Tauri v2 desktop apps, Python AI media pipelines, and local-first web software.
 
 ## Selected Work
 
