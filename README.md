@@ -10,9 +10,7 @@
 
 <p align="center">
   <a href="https://leducisme.cv">Portfolio</a> ·
-  <a href="https://leducisme.cv/en/cv">Engineering CV (EN)</a> ·
-  <a href="https://leducisme.cv/vi/cv">CV Kỹ thuật (VI)</a> ·
-  <a href="https://www.binance.com/en/square/profile/leducisme">Binance Square</a> ·
+  <a href="https://leducisme.cv/en/cv">CV</a> ·
   <a href="mailto:contact@leducisme.cv">contact@leducisme.cv</a>
 </p>
 
@@ -29,7 +27,6 @@ Automation &amp; systems engineer based in Da Nang, Vietnam. I build native Rust
 | **[IG Archive Studio](https://github.com/leduc2404/ig-archive-studio)** | Dual-runtime Instagram Direct archive viewer with browser SQLite WASM + OPFS FTS5 trigram search &amp; zero-dep Node.js mode | `JavaScript · SQLite WASM · OPFS · Node.js` | [leducisme.cv/ins-json](https://leducisme.cv/ins-json/) |
 | **[Pham Land](https://github.com/leduc2404/pham-land)** | Production Central Vietnam real estate portal with Next.js SSR, structured property search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
 | **[Quitz](https://github.com/leduc2404/quitz)** | Offline-first quiz &amp; flashcard PWA with multi-schema JSON import, Leitner SRS &amp; URL-compressed sharing | `JavaScript · Vite · PWA · Firebase` | [leducisme.cv/quitz](https://leducisme.cv/quitz/) |
-| **OrbitOKX** | Pure-Python multi-account OKX Square automation pipeline with crawl/dedup, Gemini rewriting, ECDSA signing &amp; Telegram control | `Python · curl_cffi · SQLite · Gemini` | [Overview](https://leducisme.cv/en#record) |
 | **[leducisme.cv](https://github.com/leduc2404/portfolio)** | Bilingual SSG engineering portfolio &amp; strict 1-page printable A4 CV with interactive SVG system blueprints | `React 19 · Vite 7 · SSG` | [leducisme.cv](https://leducisme.cv) |
 
 ## Case Studies &amp; Operational Systems
