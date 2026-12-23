@@ -14,48 +14,35 @@
   <a href="mailto:contact@leducisme.cv">contact@leducisme.cv</a>
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=5AE0A4&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=28&amp;lines=Native+desktop+(Rust+%2F+Tauri+v2)+%E2%80%94+Windows+%26+Linux;Local-first+apps+%E2%80%94+Dexie+%C2%B7+SQLite+WASM+%C2%B7+OPFS;Production+web+%26+AI+%E2%80%94+React+19+%C2%B7+Next.js+%C2%B7+Python" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=085436&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=28&amp;lines=Native+desktop+(Rust+%2F+Tauri+v2)+%E2%80%94+Windows+%26+Linux;Local-first+apps+%E2%80%94+Dexie+%C2%B7+SQLite+WASM+%C2%B7+OPFS;Production+web+%26+AI+%E2%80%94+React+19+%C2%B7+Next.js+%C2%B7+Python" />
-    <img alt="Focus areas" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=14&amp;duration=3200&amp;pause=1400&amp;color=085436&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=28&amp;lines=Native+desktop+(Rust+%2F+Tauri+v2)+%E2%80%94+Windows+%26+Linux;Local-first+apps+%E2%80%94+Dexie+%C2%B7+SQLite+WASM+%C2%B7+OPFS;Production+web+%26+AI+%E2%80%94+React+19+%C2%B7+Next.js+%C2%B7+Python" />
-  </picture>
-</p>
-
 ---
 
-Financial Technology undergraduate in Da Nang, Vietnam. Building open-source native Rust/Tauri v2 desktop apps, Python AI media pipelines, and local-first web software.
+Systems &amp; local-first software engineer in Da Nang, Vietnam. Building native Rust/Tauri v2 desktop apps, Android/Vulkan/C++20 runtime optimizations, Python AI media pipelines, and offline-first web software.
 
-## Selected Work
+## Open-Source &amp; Systems Work
+
+- **[`iDroid` (SM8850 / Adreno 840 optimization fork)](https://github.com/leduc2404/iDroid/tree/opt/sm8850)** — C++20/Rust/Vulkan profiling and patches for running unmodified iOS natively on Snapdragon 8 Elite Gen 5 (`SM8850` / Adreno 840 / Turnip): 2+6 Prime+Perf Oryon CPU topology classification, zero-copy `/dev/dma_heap/system` dma-buf verification (`rt-imports-refused`: 100% → 0%), and descriptor rebind counter fixes.
+- **[`Quitz`](https://github.com/leduc2404/quitz)** — Maintainer of an offline-first quiz &amp; Leitner SRS PWA accepting community contributions (e.g., [#2](https://github.com/leduc2404/quitz/issues/2), [#14](https://github.com/leduc2404/quitz/pull/14)).
+
+## Selected Projects
 
 | Project | Focus | Stack | Live |
 |---|---|---|---|
 | **[Keepframe](https://github.com/leduc2404/keepframe)** | Native desktop client &amp; pinned widget for Windows &amp; Linux (Win32 `HWND_BOTTOM`, pure-Rust BYOK APK extractor, 5-layer SDK) | `Tauri v2 · Rust · React 19` | [Release v2.0.1](https://github.com/leduc2404/keepframe/releases/latest) |
 | **[Lumen](https://github.com/leduc2404/lumen-ebook)** | Local-first 15-format ebook &amp; PDF reader PWA (17 Dexie tables, SHA-256 sync, FSRS review, BYOK AI) | `TypeScript · React · Dexie` | [leducisme.cv/lumen](https://leducisme.cv/lumen/) |
 | **[IG Archive Studio](https://github.com/leduc2404/ig-archive-studio)** | Dual-runtime Instagram archive viewer with SQLite WASM + OPFS FTS5 trigram search &amp; Node.js mode | `JavaScript · SQLite WASM · OPFS` | [leducisme.cv/ins-json](https://leducisme.cv/ins-json/) |
-| **[Pham Land](https://github.com/leduc2404/pham-land)** | Production real estate portal with Next.js SSR, structured search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
 | **[Quitz](https://github.com/leduc2404/quitz)** | Offline-first quiz PWA with multi-schema JSON import, Leitner SRS &amp; URL-compressed sharing | `JavaScript · Vite · PWA` | [leducisme.cv/quitz](https://leducisme.cv/quitz/) |
 | **[Video Automation Studio](https://github.com/leduc2404/video-automation)** | 8-stage parallel AI video localisation &amp; OCR subtitle-masking pipeline with Remotion 4, React 19 UI &amp; Telegram bot | `Python · React 19 · Remotion 4` | [Case study](https://leducisme.cv/en/work/video-automation) |
+| **[Pham Land](https://github.com/leduc2404/pham-land)** | Production real estate portal with Next.js SSR, structured search &amp; Firestore | `TypeScript · Next.js · Firebase` | [bdsphamland.com](https://www.bdsphamland.com) |
 
 ## Technical Stack
 
 | Domain | Primary Technologies |
 |---|---|
-| **Native Desktop** | `Tauri v2`, `Rust`, `Win32 API`, `Linux / AppImage`, `WebView2`, `FFmpeg` |
+| **Systems &amp; Native** | `Rust`, `C++20`, `Vulkan / Turnip`, `Tauri v2`, `Win32 API`, `Android NDK / ADB` |
 | **Local-First &amp; PWA** | `IndexedDB / Dexie`, `SQLite WASM`, `OPFS`, `FTS5`, `Service Workers`, `PDF.js` |
-| **Web &amp; Systems** | `TypeScript`, `React 19`, `Next.js`, `Vite`, `Node.js (node:sqlite, node:test)`, `Vercel Edge` |
-| **Automation &amp; AI** | `Python`, `SQLite WAL`, `Gemini / OpenAI APIs`, `Telegram Bot API` |
+| **Web &amp; Runtime** | `TypeScript`, `React 19`, `Next.js`, `Vite`, `Node.js (node:sqlite, node:test)`, `Vercel Edge` |
+| **Automation &amp; AI** | `Python`, `SQLite WAL`, `Gemini / OpenAI APIs`, `FFmpeg`, `Remotion 4` |
 | **Data &amp; Cloud** | `Firebase / Firestore`, `Supabase`, `Tailwind CSS` |
-
-## Languages
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=5ae0a4&amp;text_color=eeefe9&amp;bg_color=161916&amp;border_color=303530&amp;border_radius=0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=085436&amp;text_color=111311&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
-    <img alt="Top Languages" height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leduc2404&amp;layout=compact&amp;langs_count=6&amp;disable_animations=true&amp;title_color=085436&amp;text_color=111311&amp;bg_color=f8f8f5&amp;border_color=c8cac2&amp;border_radius=0" />
-  </picture>
-</p>
 
 ## Contribution Graph
 
@@ -70,9 +57,3 @@ Financial Technology undergraduate in Da Nang, Vietnam. Building open-source nat
 <p align="center">
   <sub>Da Nang, Vietnam · 16.0544° N, 108.2022° E · <a href="mailto:contact@leducisme.cv">contact@leducisme.cv</a></sub>
 </p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;height=6&amp;color=3cd08e&amp;section=footer" />
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=rect&amp;height=6&amp;color=0c6b47&amp;section=footer" />
-  <img alt="" src="https://capsule-render.vercel.app/api?type=rect&amp;height=6&amp;color=0c6b47&amp;section=footer" width="100%" />
-</picture>
