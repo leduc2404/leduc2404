@@ -20,8 +20,9 @@ Systems &amp; local-first software engineer in Da Nang, Vietnam. Building native
 
 ## Open-Source &amp; Systems Work
 
-- **[`iDroid` (SM8850 / Adreno 840 optimization fork)](https://github.com/leduc2404/iDroid/tree/opt/sm8850)** — C++20/Rust/Vulkan profiling and patches for running unmodified iOS natively on Snapdragon 8 Elite Gen 5 (`SM8850` / Adreno 840 / Turnip): 2+6 Prime+Perf Oryon CPU topology classification, zero-copy `/dev/dma_heap/system` dma-buf verification (`rt-imports-refused`: 100% → 0%), and descriptor rebind counter fixes.
-- **[`Quitz`](https://github.com/leduc2404/quitz)** — Maintainer of an offline-first quiz &amp; Leitner SRS PWA accepting community contributions (e.g., [#2](https://github.com/leduc2404/quitz/issues/2), [#14](https://github.com/leduc2404/quitz/pull/14)).
+- **[`tiann/iDroid` (upstream contributor)](https://github.com/tiann/iDroid)** — Merged C++20 kernel host test suite in [PR #4727](https://github.com/tiann/iDroid/pull/4727) (`tests/host/batterytest.cpp`: shared-memory state, packed 84-byte interest notifications, dead-client pruning, and `fork()` isolation); real-iOS SM8850 / Adreno 840 hardware benchmarks &amp; triage on [#4001](https://github.com/tiann/iDroid/pull/4001#issuecomment-7994263159), [#4671](https://github.com/tiann/iDroid/pull/4671#issuecomment-8027205269), and [#4620](https://github.com/tiann/iDroid/issues/4620#issuecomment-8027205932).
+- **[`iDroid` (SM8850 / Adreno 840 optimization fork)](https://github.com/leduc2404/iDroid/tree/opt/sm8850)** — C++20/Rust/Vulkan profiling and builds for running unmodified iOS natively on Snapdragon 8 Elite Gen 5 (`SM8850` / Adreno 840 / Turnip): zero-copy `/dev/dma_heap/system` dma-buf (`rt-imports-refused`: 100% → 0%) and `RB_DISABLE_GPU=0`.
+- **Open-Source Maintainer** — Reviewing &amp; merging community PRs across [`Lumen`](https://github.com/leduc2404/lumen-ebook) ([#11](https://github.com/leduc2404/lumen-ebook/pull/11)) and [`Quitz`](https://github.com/leduc2404/quitz) ([#14](https://github.com/leduc2404/quitz/pull/14)).
 
 ## Selected Projects
 
