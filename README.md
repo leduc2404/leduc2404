@@ -22,6 +22,7 @@ Systems &amp; local-first software engineer in Da Nang, Vietnam. Building native
 
 | Project | Contribution | Stack | Status |
 |---|---|---|---|
+| **[`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)** | [PR #6266](https://github.com/gelenmedya/rustyfiles/pull/6266) — Repair stale Store app pins across both dock islands after updates (`#6251`) | `Rust · Win32` | Merged |
 | **[`microsoft/apm`](https://github.com/microsoft/apm)** | [PR #8022](https://github.com/microsoft/apm/pull/8022) — Tighten warning assertions in unit compile tests (`#3450`) | `Python · Tests` | Merged |
 | **[`tiann/iDroid`](https://github.com/tiann/iDroid)** | [PR #5132](https://github.com/tiann/iDroid/pull/5132) — Enforce matching Report IDs and widen HID range math in `kernel/carplay_touch.h` | `C++20 · HID` | Merged |
 | **[`tiann/iDroid`](https://github.com/tiann/iDroid)** | [PR #5013](https://github.com/tiann/iDroid/pull/5013) — Enforce cache-directory boundary for WebKit blob aliases (cache-accounting fix) | `C++20 · Security` | Merged |
