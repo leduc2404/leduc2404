@@ -22,6 +22,7 @@ Systems &amp; local-first software engineer in Da Nang, Vietnam. Building native
 
 | Project | Contribution | Stack | Status |
 |---|---|---|---|
+| **[`HuhDept/WinRust`](https://github.com/HuhDept/WinRust)** | [PR #3348](https://github.com/HuhDept/WinRust/pull/3348) (`1606eb4e2`) &amp; [PR #3349](https://github.com/HuhDept/WinRust/pull/3349) (`5e6641c6e`) — Keep empty `rust-search` journal until cleanup finishes (`#3315`) &amp; seed `plugins.txt` before advancing `version.txt` (`#3314`) | `Rust · Windows` | Merged |
 | **[`gelenmedya/rustyfiles`](https://github.com/gelenmedya/rustyfiles)** | [PR #6266](https://github.com/gelenmedya/rustyfiles/pull/6266) — Repair stale Store app pins across both dock islands after updates (`#6251`) | `Rust · Win32` | Merged |
 | **[`microsoft/apm`](https://github.com/microsoft/apm)** | [PR #8022](https://github.com/microsoft/apm/pull/8022) — Tighten warning assertions in unit compile tests (`#3450`) | `Python · Tests` | Merged |
 | **[`tiann/iDroid`](https://github.com/tiann/iDroid)** | [PR #5132](https://github.com/tiann/iDroid/pull/5132) — Enforce matching Report IDs and widen HID range math in `kernel/carplay_touch.h` | `C++20 · HID` | Merged |
